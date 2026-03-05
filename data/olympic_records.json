@@ -1,0 +1,1168 @@
+{
+  "metadata": {
+    "title": "올림픽 기록 기반 종목 남녀 비교 데이터",
+    "description": "Olympic Records (OR) and World Records (WR) for measurable sports",
+    "last_updated": "2024-08-15",
+    "sources": ["Olympics.com", "World Athletics", "World Aquatics", "Wikipedia"],
+    "notes": "OR = Olympic Record, WR = World Record. 기록은 개인 최고 기준."
+  },
+  "sports": [
+    {
+      "id": "athletics",
+      "name": "육상",
+      "name_en": "Athletics",
+      "icon": "🏃",
+      "status": "active",
+      "categories": ["트랙", "필드", "도로", "혼성"]
+    },
+    {
+      "id": "swimming",
+      "name": "수영",
+      "name_en": "Swimming",
+      "icon": "🏊",
+      "status": "active",
+      "categories": ["자유형", "배영", "평영", "접영", "혼영", "릴레이"]
+    },
+    {
+      "id": "weightlifting",
+      "name": "역도",
+      "name_en": "Weightlifting",
+      "icon": "🏋️",
+      "status": "active",
+      "categories": ["체급별"]
+    },
+    {
+      "id": "cycling_track",
+      "name": "사이클(트랙)",
+      "name_en": "Track Cycling",
+      "icon": "🚴",
+      "status": "active",
+      "categories": ["스프린트", "지구력"]
+    },
+    {
+      "id": "shooting",
+      "name": "사격",
+      "name_en": "Shooting",
+      "icon": "🔫",
+      "status": "active",
+      "categories": ["소총", "권총", "클레이"]
+    },
+    {
+      "id": "rowing",
+      "name": "조정",
+      "name_en": "Rowing",
+      "icon": "🚣",
+      "status": "active",
+      "categories": ["스컬", "스위프"]
+    },
+    {
+      "id": "canoeing",
+      "name": "카누",
+      "name_en": "Canoeing",
+      "icon": "🛶",
+      "status": "active",
+      "categories": ["스프린트", "슬라럼"]
+    },
+    {
+      "id": "speed_skating",
+      "name": "빙속(동계)",
+      "name_en": "Speed Skating",
+      "icon": "⛸️",
+      "status": "active",
+      "categories": ["short", "long"],
+      "winter": true
+    }
+  ],
+  "events": [
+    {
+      "sport": "athletics",
+      "category": "트랙",
+      "event": "100m",
+      "event_en": "100m",
+      "unit": "s",
+      "lower_is_better": true,
+      "status": "active",
+      "men": {
+        "or": { "record": 9.63, "athlete": "Usain Bolt", "country": "JAM", "year": 2012, "games": "런던" },
+        "wr": { "record": 9.58, "athlete": "Usain Bolt", "country": "JAM", "year": 2009 }
+      },
+      "women": {
+        "or": { "record": 10.62, "athlete": "Florence Griffith-Joyner", "country": "USA", "year": 1988, "games": "서울" },
+        "wr": { "record": 10.49, "athlete": "Florence Griffith-Joyner", "country": "USA", "year": 1988 }
+      },
+      "notes": [
+        { "type": "wind", "text": "여자 WR(10.49)은 풍속 논란 - 공식 0.0m/s이나 실제 +5~7m/s 추정", "gender": "F" },
+        { "type": "drug", "text": "Griffith-Joyner: 약물 의혹 (확정 아님), 1998년 38세 사망", "gender": "F" },
+        { "type": "drug", "text": "Ben Johnson(1988 OR 9.79): 약물 양성으로 박탈", "gender": "M" }
+      ]
+    },
+    {
+      "sport": "athletics",
+      "category": "트랙",
+      "event": "200m",
+      "event_en": "200m",
+      "unit": "s",
+      "lower_is_better": true,
+      "status": "active",
+      "men": {
+        "or": { "record": 19.30, "athlete": "Usain Bolt", "country": "JAM", "year": 2008, "games": "베이징" },
+        "wr": { "record": 19.19, "athlete": "Usain Bolt", "country": "JAM", "year": 2009 }
+      },
+      "women": {
+        "or": { "record": 21.34, "athlete": "Florence Griffith-Joyner", "country": "USA", "year": 1988, "games": "서울" },
+        "wr": { "record": 21.34, "athlete": "Florence Griffith-Joyner", "country": "USA", "year": 1988 }
+      },
+      "notes": [
+        { "type": "drug", "text": "Griffith-Joyner: 약물 의혹 존재", "gender": "F" }
+      ]
+    },
+    {
+      "sport": "athletics",
+      "category": "트랙",
+      "event": "400m",
+      "event_en": "400m",
+      "unit": "s",
+      "lower_is_better": true,
+      "status": "active",
+      "men": {
+        "or": { "record": 43.03, "athlete": "Wayde van Niekerk", "country": "RSA", "year": 2016, "games": "리우" },
+        "wr": { "record": 43.03, "athlete": "Wayde van Niekerk", "country": "RSA", "year": 2016 }
+      },
+      "women": {
+        "or": { "record": 48.25, "athlete": "Marie-José Pérec", "country": "FRA", "year": 1996, "games": "애틀랜타" },
+        "wr": { "record": 47.60, "athlete": "Marita Koch", "country": "GDR", "year": 1985 }
+      },
+      "notes": [
+        { "type": "drug", "text": "여자 WR(Koch, 47.60): 동독 국가 조직 도핑 시대의 기록", "gender": "F" }
+      ]
+    },
+    {
+      "sport": "athletics",
+      "category": "트랙",
+      "event": "800m",
+      "event_en": "800m",
+      "unit": "s",
+      "lower_is_better": true,
+      "status": "active",
+      "men": {
+        "or": { "record": 100.91, "athlete": "David Rudisha", "country": "KEN", "year": 2012, "games": "런던" },
+        "wr": { "record": 100.91, "athlete": "David Rudisha", "country": "KEN", "year": 2012 }
+      },
+      "women": {
+        "or": { "record": 113.28, "athlete": "Nadezhda Olizarenko", "country": "URS", "year": 1980, "games": "모스크바" },
+        "wr": { "record": 113.28, "athlete": "Jarmila Kratochvílová", "country": "TCH", "year": 1983 }
+      },
+      "notes": [
+        { "type": "drug", "text": "여자 OR/WR 모두 동구권 도핑 의심 시대 기록 (1980-83)", "gender": "F" },
+        { "type": "controversy", "text": "Caster Semenya: DSD(성발달장애) 논란으로 출전 제한", "gender": "F" }
+      ]
+    },
+    {
+      "sport": "athletics",
+      "category": "트랙",
+      "event": "1500m",
+      "event_en": "1500m",
+      "unit": "s",
+      "lower_is_better": true,
+      "status": "active",
+      "men": {
+        "or": { "record": 207.20, "athlete": "Jakob Ingebrigtsen", "country": "NOR", "year": 2024, "games": "파리" },
+        "wr": { "record": 206.00, "athlete": "Hicham El Guerrouj", "country": "MAR", "year": 1998 }
+      },
+      "women": {
+        "or": { "record": 230.07, "athlete": "Faith Kipyegon", "country": "KEN", "year": 2024, "games": "파리" },
+        "wr": { "record": 230.07, "athlete": "Faith Kipyegon", "country": "KEN", "year": 2024 }
+      },
+      "notes": []
+    },
+    {
+      "sport": "athletics",
+      "category": "트랙",
+      "event": "5000m",
+      "event_en": "5000m",
+      "unit": "s",
+      "lower_is_better": true,
+      "status": "active",
+      "men": {
+        "or": { "record": 762.95, "athlete": "Joshua Cheptegei", "country": "UGA", "year": 2024, "games": "파리" },
+        "wr": { "record": 745.90, "athlete": "Joshua Cheptegei", "country": "UGA", "year": 2020 }
+      },
+      "women": {
+        "or": { "record": 854.87, "athlete": "Vivian Cheruiyot", "country": "KEN", "year": 2016, "games": "리우" },
+        "wr": { "record": 847.25, "athlete": "Gudaf Tsegay", "country": "ETH", "year": 2023 }
+      },
+      "notes": []
+    },
+    {
+      "sport": "athletics",
+      "category": "트랙",
+      "event": "10000m",
+      "event_en": "10000m",
+      "unit": "s",
+      "lower_is_better": true,
+      "status": "active",
+      "men": {
+        "or": { "record": 1621.43, "athlete": "Kenenisa Bekele", "country": "ETH", "year": 2008, "games": "베이징" },
+        "wr": { "record": 1600.35, "athlete": "Joshua Cheptegei", "country": "UGA", "year": 2020 }
+      },
+      "women": {
+        "or": { "record": 1769.44, "athlete": "Almaz Ayana", "country": "ETH", "year": 2016, "games": "리우" },
+        "wr": { "record": 1769.44, "athlete": "Almaz Ayana", "country": "ETH", "year": 2016 }
+      },
+      "notes": [
+        { "type": "drug", "text": "Ayana(여자 WR): 에티오피아 반도핑 시스템 미비 논란", "gender": "F" }
+      ]
+    },
+    {
+      "sport": "athletics",
+      "category": "트랙",
+      "event": "110m 허들",
+      "event_en": "110m Hurdles",
+      "unit": "s",
+      "lower_is_better": true,
+      "status": "active",
+      "men": {
+        "or": { "record": 12.91, "athlete": "Liu Xiang", "country": "CHN", "year": 2004, "games": "아테네" },
+        "wr": { "record": 12.80, "athlete": "Aries Merritt", "country": "USA", "year": 2012 }
+      },
+      "women": null,
+      "notes": [],
+      "gender_note": "남자 전용 종목 (여자는 100m 허들)"
+    },
+    {
+      "sport": "athletics",
+      "category": "트랙",
+      "event": "100m 허들",
+      "event_en": "100m Hurdles",
+      "unit": "s",
+      "lower_is_better": true,
+      "status": "active",
+      "men": null,
+      "women": {
+        "or": { "record": 12.26, "athlete": "Jasmine Camacho-Quinn", "country": "PUR", "year": 2021, "games": "도쿄" },
+        "wr": { "record": 12.06, "athlete": "Tobi Amusan", "country": "NGR", "year": 2022 }
+      },
+      "notes": [
+        { "type": "drug", "text": "Amusan WR(12.06): 반도핑 규정 위반 혐의 조사 중", "gender": "F" }
+      ],
+      "gender_note": "여자 전용 종목 (남자는 110m 허들)"
+    },
+    {
+      "sport": "athletics",
+      "category": "트랙",
+      "event": "400m 허들",
+      "event_en": "400m Hurdles",
+      "unit": "s",
+      "lower_is_better": true,
+      "status": "active",
+      "men": {
+        "or": { "record": 45.94, "athlete": "Karsten Warholm", "country": "NOR", "year": 2021, "games": "도쿄" },
+        "wr": { "record": 45.94, "athlete": "Karsten Warholm", "country": "NOR", "year": 2021 }
+      },
+      "women": {
+        "or": { "record": 50.68, "athlete": "Sydney McLaughlin-Levrone", "country": "USA", "year": 2024, "games": "파리" },
+        "wr": { "record": 50.37, "athlete": "Sydney McLaughlin-Levrone", "country": "USA", "year": 2024 }
+      },
+      "notes": [
+        { "type": "tech", "text": "2020년대 슈퍼슈즈(카본 플레이트) 기술 발전으로 기록 급락", "gender": "B" }
+      ]
+    },
+    {
+      "sport": "athletics",
+      "category": "트랙",
+      "event": "3000m 장애물",
+      "event_en": "3000m Steeplechase",
+      "unit": "s",
+      "lower_is_better": true,
+      "status": "active",
+      "men": {
+        "or": { "record": 480.09, "athlete": "Conseslus Kipruto", "country": "KEN", "year": 2016, "games": "리우" },
+        "wr": { "record": 473.63, "athlete": "Saifeddine El Alami", "country": "MAR", "year": 2024 }
+      },
+      "women": {
+        "or": { "record": 537.73, "athlete": "Peruth Chemutai", "country": "UGA", "year": 2024, "games": "파리" },
+        "wr": { "record": 534.19, "athlete": "Beatrice Chepkoech", "country": "KEN", "year": 2018 }
+      },
+      "notes": []
+    },
+    {
+      "sport": "athletics",
+      "category": "도로",
+      "event": "마라톤",
+      "event_en": "Marathon",
+      "unit": "s",
+      "lower_is_better": true,
+      "status": "active",
+      "men": {
+        "or": { "record": 7586, "athlete": "Tamirat Tola", "country": "ETH", "year": 2024, "games": "파리" },
+        "wr": { "record": 7219, "athlete": "Kelvin Kiptum", "country": "KEN", "year": 2023 }
+      },
+      "women": {
+        "or": { "record": 8537, "athlete": "Tiki Gelana", "country": "ETH", "year": 2012, "games": "런던" },
+        "wr": { "record": 7801, "athlete": "Ruth Chepngetich", "country": "KEN", "year": 2024 }
+      },
+      "notes": [
+        { "type": "info", "text": "Kiptum(남자 WR): 2024년 2월 교통사고로 사망", "gender": "M" }
+      ]
+    },
+    {
+      "sport": "athletics",
+      "category": "도로",
+      "event": "20km 경보",
+      "event_en": "20km Race Walk",
+      "unit": "s",
+      "lower_is_better": true,
+      "status": "active",
+      "men": {
+        "or": { "record": 4608, "athlete": "Chen Ding", "country": "CHN", "year": 2012, "games": "런던" },
+        "wr": { "record": 4546, "athlete": "Yusuke Suzuki", "country": "JPN", "year": 2015 }
+      },
+      "women": {
+        "or": { "record": 5224, "athlete": "Yang Jiayu", "country": "CHN", "year": 2024, "games": "파리" },
+        "wr": { "record": 5140, "athlete": "Yang Jiayu", "country": "CHN", "year": 2021 }
+      },
+      "notes": []
+    },
+    {
+      "sport": "athletics",
+      "category": "도로",
+      "event": "50km 경보",
+      "event_en": "50km Race Walk",
+      "unit": "s",
+      "lower_is_better": true,
+      "status": "discontinued-2020",
+      "status_note": "2024 파리부터 폐지, 혼합 단체 경보 마라톤으로 대체",
+      "men": {
+        "or": { "record": 13526, "athlete": "Robert Korzeniowski", "country": "POL", "year": 2000, "games": "시드니" },
+        "wr": { "record": 13254, "athlete": "Yohann Diniz", "country": "FRA", "year": 2014 }
+      },
+      "women": null,
+      "notes": [],
+      "gender_note": "남자 전용 종목이었음"
+    },
+    {
+      "sport": "athletics",
+      "category": "필드",
+      "event": "높이뛰기",
+      "event_en": "High Jump",
+      "unit": "m",
+      "lower_is_better": false,
+      "status": "active",
+      "men": {
+        "or": { "record": 2.39, "athlete": "Charles Austin", "country": "USA", "year": 1996, "games": "애틀랜타" },
+        "wr": { "record": 2.45, "athlete": "Javier Sotomayor", "country": "CUB", "year": 1993 }
+      },
+      "women": {
+        "or": { "record": 2.06, "athlete": "Yelena Slesarenko", "country": "RUS", "year": 2004, "games": "아테네" },
+        "wr": { "record": 2.09, "athlete": "Stefka Kostadinova", "country": "BUL", "year": 1987 }
+      },
+      "notes": [
+        { "type": "drug", "text": "Sotomayor(남자 WR): 1999년 약물 양성 판정 이력", "gender": "M" }
+      ]
+    },
+    {
+      "sport": "athletics",
+      "category": "필드",
+      "event": "장대높이뛰기",
+      "event_en": "Pole Vault",
+      "unit": "m",
+      "lower_is_better": false,
+      "status": "active",
+      "men": {
+        "or": { "record": 6.03, "athlete": "Armand Duplantis", "country": "SWE", "year": 2024, "games": "파리" },
+        "wr": { "record": 6.26, "athlete": "Armand Duplantis", "country": "SWE", "year": 2025 }
+      },
+      "women": {
+        "or": { "record": 5.05, "athlete": "Yelena Isinbayeva", "country": "RUS", "year": 2008, "games": "베이징" },
+        "wr": { "record": 5.06, "athlete": "Yelena Isinbayeva", "country": "RUS", "year": 2009 }
+      },
+      "notes": []
+    },
+    {
+      "sport": "athletics",
+      "category": "필드",
+      "event": "멀리뛰기",
+      "event_en": "Long Jump",
+      "unit": "m",
+      "lower_is_better": false,
+      "status": "active",
+      "men": {
+        "or": { "record": 8.90, "athlete": "Bob Beamon", "country": "USA", "year": 1968, "games": "멕시코시티" },
+        "wr": { "record": 8.95, "athlete": "Mike Powell", "country": "USA", "year": 1991 }
+      },
+      "women": {
+        "or": { "record": 7.40, "athlete": "Jackie Joyner-Kersee", "country": "USA", "year": 1988, "games": "서울" },
+        "wr": { "record": 7.52, "athlete": "Galina Chistyakova", "country": "URS", "year": 1988 }
+      },
+      "notes": [
+        { "type": "info", "text": "Beamon OR(8.90): 고도 2240m + 허용풍속 내 기록, 23년간 깨지지 않음", "gender": "M" },
+        { "type": "drug", "text": "여자 WR(Chistyakova): 소련 도핑 시대 기록으로 의심", "gender": "F" }
+      ]
+    },
+    {
+      "sport": "athletics",
+      "category": "필드",
+      "event": "세단뛰기",
+      "event_en": "Triple Jump",
+      "unit": "m",
+      "lower_is_better": false,
+      "status": "active",
+      "men": {
+        "or": { "record": 18.09, "athlete": "Kenny Harrison", "country": "USA", "year": 1996, "games": "애틀랜타" },
+        "wr": { "record": 18.29, "athlete": "Jonathan Edwards", "country": "GBR", "year": 1995 }
+      },
+      "women": {
+        "or": { "record": 15.39, "athlete": "Françoise Mbango", "country": "CMR", "year": 2008, "games": "베이징" },
+        "wr": { "record": 15.74, "athlete": "Yulimar Rojas", "country": "VEN", "year": 2022 }
+      },
+      "notes": []
+    },
+    {
+      "sport": "athletics",
+      "category": "필드",
+      "event": "포환던지기",
+      "event_en": "Shot Put",
+      "unit": "m",
+      "lower_is_better": false,
+      "status": "active",
+      "men": {
+        "or": { "record": 23.30, "athlete": "Ryan Crouser", "country": "USA", "year": 2021, "games": "도쿄" },
+        "wr": { "record": 23.56, "athlete": "Ryan Crouser", "country": "USA", "year": 2023 }
+      },
+      "women": {
+        "or": { "record": 22.41, "athlete": "Ilona Slupianek", "country": "GDR", "year": 1980, "games": "모스크바" },
+        "wr": { "record": 22.63, "athlete": "Natalya Lisovskaya", "country": "URS", "year": 1987 }
+      },
+      "notes": [
+        { "type": "drug", "text": "여자 OR/WR 모두 동구권 도핑 시대 기록", "gender": "F" },
+        { "type": "info", "text": "남자 7.26kg vs 여자 4kg - 무게 다름 (직접 비교 불가)", "gender": "B" }
+      ]
+    },
+    {
+      "sport": "athletics",
+      "category": "필드",
+      "event": "원반던지기",
+      "event_en": "Discus Throw",
+      "unit": "m",
+      "lower_is_better": false,
+      "status": "active",
+      "men": {
+        "or": { "record": 69.89, "athlete": "Virgilijus Alekna", "country": "LTU", "year": 2004, "games": "아테네" },
+        "wr": { "record": 74.35, "athlete": "Mykolas Alekna", "country": "LTU", "year": 2024 }
+      },
+      "women": {
+        "or": { "record": 72.30, "athlete": "Martina Hellmann", "country": "GDR", "year": 1988, "games": "서울" },
+        "wr": { "record": 76.80, "athlete": "Gabriele Reinsch", "country": "GDR", "year": 1988 }
+      },
+      "notes": [
+        { "type": "drug", "text": "여자 OR/WR 모두 동독 조직적 도핑 시대 기록", "gender": "F" },
+        { "type": "info", "text": "남자 2kg vs 여자 1kg - 무게 다름 (직접 비교 불가)", "gender": "B" }
+      ]
+    },
+    {
+      "sport": "athletics",
+      "category": "필드",
+      "event": "해머던지기",
+      "event_en": "Hammer Throw",
+      "unit": "m",
+      "lower_is_better": false,
+      "status": "active",
+      "men": {
+        "or": { "record": 84.80, "athlete": "Sergey Litvinov", "country": "URS", "year": 1988, "games": "서울" },
+        "wr": { "record": 86.74, "athlete": "Yuriy Sedykh", "country": "URS", "year": 1986 }
+      },
+      "women": {
+        "or": { "record": 82.29, "athlete": "Anita Włodarczyk", "country": "POL", "year": 2016, "games": "리우" },
+        "wr": { "record": 82.98, "athlete": "Anita Włodarczyk", "country": "POL", "year": 2016 }
+      },
+      "notes": [
+        { "type": "info", "text": "남자 7.26kg vs 여자 4kg - 무게 다름", "gender": "B" }
+      ]
+    },
+    {
+      "sport": "athletics",
+      "category": "필드",
+      "event": "창던지기",
+      "event_en": "Javelin Throw",
+      "unit": "m",
+      "lower_is_better": false,
+      "status": "active",
+      "men": {
+        "or": { "record": 92.97, "athlete": "Neeraj Chopra", "country": "IND", "year": 2024, "games": "파리" },
+        "wr": { "record": 98.48, "athlete": "Jan Železný", "country": "CZE", "year": 1996 }
+      },
+      "women": {
+        "or": { "record": 71.53, "athlete": "Osleidys Menéndez", "country": "CUB", "year": 2004, "games": "아테네" },
+        "wr": { "record": 72.28, "athlete": "Barbora Špotáková", "country": "CZE", "year": 2008 }
+      },
+      "notes": [
+        { "type": "info", "text": "남자 800g vs 여자 600g - 무게 다름", "gender": "B" }
+      ]
+    },
+    {
+      "sport": "athletics",
+      "category": "혼성",
+      "event": "10종경기",
+      "event_en": "Decathlon",
+      "unit": "points",
+      "lower_is_better": false,
+      "status": "active",
+      "men": {
+        "or": { "record": 8893, "athlete": "Roman Šebrle", "country": "CZE", "year": 2004, "games": "아테네" },
+        "wr": { "record": 9126, "athlete": "Kevin Mayer", "country": "FRA", "year": 2018 }
+      },
+      "women": null,
+      "notes": [],
+      "gender_note": "남자 전용 종목 (여자는 7종경기)"
+    },
+    {
+      "sport": "athletics",
+      "category": "혼성",
+      "event": "7종경기",
+      "event_en": "Heptathlon",
+      "unit": "points",
+      "lower_is_better": false,
+      "status": "active",
+      "men": null,
+      "women": {
+        "or": { "record": 7291, "athlete": "Jackie Joyner-Kersee", "country": "USA", "year": 1988, "games": "서울" },
+        "wr": { "record": 7291, "athlete": "Jackie Joyner-Kersee", "country": "USA", "year": 1988 }
+      },
+      "notes": [],
+      "gender_note": "여자 전용 종목 (남자는 10종경기)"
+    },
+    {
+      "sport": "athletics",
+      "category": "트랙",
+      "event": "4x100m 릴레이",
+      "event_en": "4x100m Relay",
+      "unit": "s",
+      "lower_is_better": true,
+      "status": "active",
+      "men": {
+        "or": { "record": 36.84, "athlete": "자메이카", "country": "JAM", "year": 2012, "games": "런던" },
+        "wr": { "record": 36.84, "athlete": "자메이카", "country": "JAM", "year": 2012 }
+      },
+      "women": {
+        "or": { "record": 40.82, "athlete": "미국", "country": "USA", "year": 2012, "games": "런던" },
+        "wr": { "record": 40.82, "athlete": "미국", "country": "USA", "year": 2012 }
+      },
+      "notes": []
+    },
+    {
+      "sport": "athletics",
+      "category": "트랙",
+      "event": "4x400m 릴레이",
+      "event_en": "4x400m Relay",
+      "unit": "s",
+      "lower_is_better": true,
+      "status": "active",
+      "men": {
+        "or": { "record": 174.55, "athlete": "미국", "country": "USA", "year": 1993, "games": "슈투트가르트" },
+        "wr": { "record": 174.29, "athlete": "미국", "country": "USA", "year": 1993 }
+      },
+      "women": {
+        "or": { "record": 195.17, "athlete": "소련", "country": "URS", "year": 1988, "games": "서울" },
+        "wr": { "record": 195.17, "athlete": "소련", "country": "URS", "year": 1988 }
+      },
+      "notes": [
+        { "type": "drug", "text": "여자 OR/WR(소련, 1988): 동구권 도핑 시대 기록", "gender": "F" }
+      ]
+    },
+    {
+      "sport": "swimming",
+      "category": "자유형",
+      "event": "50m 자유형",
+      "event_en": "50m Freestyle",
+      "unit": "s",
+      "lower_is_better": true,
+      "status": "active",
+      "men": {
+        "or": { "record": 21.30, "athlete": "Caeleb Dressel", "country": "USA", "year": 2021, "games": "도쿄" },
+        "wr": { "record": 20.91, "athlete": "César Cielo", "country": "BRA", "year": 2009 }
+      },
+      "women": {
+        "or": { "record": 23.97, "athlete": "Sarah Sjöström", "country": "SWE", "year": 2024, "games": "파리" },
+        "wr": { "record": 23.61, "athlete": "Sarah Sjöström", "country": "SWE", "year": 2024 }
+      },
+      "notes": [
+        { "type": "tech", "text": "남자 WR(Cielo, 2009): 슈퍼수트 시대 기록 (이후 금지)", "gender": "M" }
+      ]
+    },
+    {
+      "sport": "swimming",
+      "category": "자유형",
+      "event": "100m 자유형",
+      "event_en": "100m Freestyle",
+      "unit": "s",
+      "lower_is_better": true,
+      "status": "active",
+      "men": {
+        "or": { "record": 46.40, "athlete": "Pan Zhanle", "country": "CHN", "year": 2024, "games": "파리" },
+        "wr": { "record": 46.40, "athlete": "Pan Zhanle", "country": "CHN", "year": 2024 }
+      },
+      "women": {
+        "or": { "record": 51.71, "athlete": "Sarah Sjöström", "country": "SWE", "year": 2024, "games": "파리" },
+        "wr": { "record": 51.71, "athlete": "Sarah Sjöström", "country": "SWE", "year": 2024 }
+      },
+      "notes": [
+        { "type": "drug", "text": "Pan Zhanle(남자 WR): 중국 수영 도핑 의혹 (TMZ 양성 23명), 본인은 미확인", "gender": "M" }
+      ]
+    },
+    {
+      "sport": "swimming",
+      "category": "자유형",
+      "event": "200m 자유형",
+      "event_en": "200m Freestyle",
+      "unit": "s",
+      "lower_is_better": true,
+      "status": "active",
+      "men": {
+        "or": { "record": 102.96, "athlete": "Michael Phelps", "country": "USA", "year": 2008, "games": "베이징" },
+        "wr": { "record": 102.00, "athlete": "Paul Biedermann", "country": "GER", "year": 2009 }
+      },
+      "women": {
+        "or": { "record": 113.56, "athlete": "Ariarne Titmus", "country": "AUS", "year": 2024, "games": "파리" },
+        "wr": { "record": 113.12, "athlete": "Mollie O'Callaghan", "country": "AUS", "year": 2023 }
+      },
+      "notes": [
+        { "type": "tech", "text": "남자 WR(Biedermann): 슈퍼수트 시대 기록 (2010년 금지)", "gender": "M" }
+      ]
+    },
+    {
+      "sport": "swimming",
+      "category": "자유형",
+      "event": "400m 자유형",
+      "event_en": "400m Freestyle",
+      "unit": "s",
+      "lower_is_better": true,
+      "status": "active",
+      "men": {
+        "or": { "record": 220.07, "athlete": "Paul Biedermann", "country": "GER", "year": 2009, "games": "로마" },
+        "wr": { "record": 220.07, "athlete": "Paul Biedermann", "country": "GER", "year": 2009 }
+      },
+      "women": {
+        "or": { "record": 233.83, "athlete": "Ariarne Titmus", "country": "AUS", "year": 2021, "games": "도쿄" },
+        "wr": { "record": 233.38, "athlete": "Ariarne Titmus", "country": "AUS", "year": 2023 }
+      },
+      "notes": [
+        { "type": "tech", "text": "남자 WR(Biedermann): 슈퍼수트 시대 기록", "gender": "M" }
+      ]
+    },
+    {
+      "sport": "swimming",
+      "category": "자유형",
+      "event": "800m 자유형",
+      "event_en": "800m Freestyle",
+      "unit": "s",
+      "lower_is_better": true,
+      "status": "active",
+      "men": {
+        "or": { "record": 452.12, "athlete": "Daniel Wiffen", "country": "IRL", "year": 2024, "games": "파리" },
+        "wr": { "record": 452.12, "athlete": "Daniel Wiffen", "country": "IRL", "year": 2024 }
+      },
+      "women": {
+        "or": { "record": 492.57, "athlete": "Katie Ledecky", "country": "USA", "year": 2016, "games": "리우" },
+        "wr": { "record": 490.79, "athlete": "Katie Ledecky", "country": "USA", "year": 2016 }
+      },
+      "notes": [
+        { "type": "info", "text": "남자 800m 자유형은 2020 도쿄부터 정식 종목", "gender": "M" }
+      ]
+    },
+    {
+      "sport": "swimming",
+      "category": "자유형",
+      "event": "1500m 자유형",
+      "event_en": "1500m Freestyle",
+      "unit": "s",
+      "lower_is_better": true,
+      "status": "active",
+      "men": {
+        "or": { "record": 871.41, "athlete": "Sun Yang", "country": "CHN", "year": 2012, "games": "런던" },
+        "wr": { "record": 871.02, "athlete": "Sun Yang", "country": "CHN", "year": 2012 }
+      },
+      "women": {
+        "or": { "record": 920.46, "athlete": "Katie Ledecky", "country": "USA", "year": 2016, "games": "리우" },
+        "wr": { "record": 912.56, "athlete": "Katie Ledecky", "country": "USA", "year": 2018 }
+      },
+      "notes": [
+        { "type": "drug", "text": "Sun Yang(남자 OR/WR): 도핑 양성 → 4년 자격정지 (2020)", "gender": "M" },
+        { "type": "info", "text": "여자 1500m 자유형은 2020 도쿄부터 정식 종목", "gender": "F" }
+      ]
+    },
+    {
+      "sport": "swimming",
+      "category": "배영",
+      "event": "100m 배영",
+      "event_en": "100m Backstroke",
+      "unit": "s",
+      "lower_is_better": true,
+      "status": "active",
+      "men": {
+        "or": { "record": 51.85, "athlete": "Thomas Ceccon", "country": "ITA", "year": 2024, "games": "파리" },
+        "wr": { "record": 51.60, "athlete": "Thomas Ceccon", "country": "ITA", "year": 2022 }
+      },
+      "women": {
+        "or": { "record": 57.33, "athlete": "Kaylee McKeown", "country": "AUS", "year": 2024, "games": "파리" },
+        "wr": { "record": 57.33, "athlete": "Kaylee McKeown", "country": "AUS", "year": 2024 }
+      },
+      "notes": []
+    },
+    {
+      "sport": "swimming",
+      "category": "배영",
+      "event": "200m 배영",
+      "event_en": "200m Backstroke",
+      "unit": "s",
+      "lower_is_better": true,
+      "status": "active",
+      "men": {
+        "or": { "record": 113.05, "athlete": "Ryan Murphy", "country": "USA", "year": 2016, "games": "리우" },
+        "wr": { "record": 111.92, "athlete": "Aaron Peirsol", "country": "USA", "year": 2009 }
+      },
+      "women": {
+        "or": { "record": 123.35, "athlete": "Missy Franklin", "country": "USA", "year": 2012, "games": "런던" },
+        "wr": { "record": 123.35, "athlete": "Regan Smith", "country": "USA", "year": 2023 }
+      },
+      "notes": [
+        { "type": "tech", "text": "남자 WR(Peirsol): 슈퍼수트 시대 기록", "gender": "M" }
+      ]
+    },
+    {
+      "sport": "swimming",
+      "category": "평영",
+      "event": "100m 평영",
+      "event_en": "100m Breaststroke",
+      "unit": "s",
+      "lower_is_better": true,
+      "status": "active",
+      "men": {
+        "or": { "record": 57.47, "athlete": "Adam Peaty", "country": "GBR", "year": 2021, "games": "도쿄" },
+        "wr": { "record": 56.88, "athlete": "Adam Peaty", "country": "GBR", "year": 2019 }
+      },
+      "women": {
+        "or": { "record": 64.59, "athlete": "Tatjana Smith", "country": "RSA", "year": 2024, "games": "파리" },
+        "wr": { "record": 64.25, "athlete": "Lily King", "country": "USA", "year": 2024 }
+      },
+      "notes": []
+    },
+    {
+      "sport": "swimming",
+      "category": "평영",
+      "event": "200m 평영",
+      "event_en": "200m Breaststroke",
+      "unit": "s",
+      "lower_is_better": true,
+      "status": "active",
+      "men": {
+        "or": { "record": 126.12, "athlete": "Leon Marchand", "country": "FRA", "year": 2024, "games": "파리" },
+        "wr": { "record": 125.95, "athlete": "Leon Marchand", "country": "FRA", "year": 2024 }
+      },
+      "women": {
+        "or": { "record": 139.11, "athlete": "Tatjana Smith", "country": "RSA", "year": 2024, "games": "파리" },
+        "wr": { "record": 138.95, "athlete": "Tatjana Smith", "country": "RSA", "year": 2024 }
+      },
+      "notes": []
+    },
+    {
+      "sport": "swimming",
+      "category": "접영",
+      "event": "100m 접영",
+      "event_en": "100m Butterfly",
+      "unit": "s",
+      "lower_is_better": true,
+      "status": "active",
+      "men": {
+        "or": { "record": 49.45, "athlete": "Joseph Schooling", "country": "SGP", "year": 2016, "games": "리우" },
+        "wr": { "record": 49.45, "athlete": "Caeleb Dressel", "country": "USA", "year": 2019 }
+      },
+      "women": {
+        "or": { "record": 55.37, "athlete": "Gretchen Walsh", "country": "USA", "year": 2024, "games": "파리" },
+        "wr": { "record": 54.65, "athlete": "Gretchen Walsh", "country": "USA", "year": 2024 }
+      },
+      "notes": []
+    },
+    {
+      "sport": "swimming",
+      "category": "접영",
+      "event": "200m 접영",
+      "event_en": "200m Butterfly",
+      "unit": "s",
+      "lower_is_better": true,
+      "status": "active",
+      "men": {
+        "or": { "record": 111.51, "athlete": "Leon Marchand", "country": "FRA", "year": 2024, "games": "파리" },
+        "wr": { "record": 110.73, "athlete": "Kristóf Milák", "country": "HUN", "year": 2022 }
+      },
+      "women": {
+        "or": { "record": 123.04, "athlete": "Zhang Yufei", "country": "CHN", "year": 2021, "games": "도쿄" },
+        "wr": { "record": 121.81, "athlete": "Liu Zige", "country": "CHN", "year": 2009 }
+      },
+      "notes": [
+        { "type": "tech", "text": "여자 WR(Liu Zige): 슈퍼수트 시대 기록", "gender": "F" }
+      ]
+    },
+    {
+      "sport": "swimming",
+      "category": "혼영",
+      "event": "200m 개인혼영",
+      "event_en": "200m Individual Medley",
+      "unit": "s",
+      "lower_is_better": true,
+      "status": "active",
+      "men": {
+        "or": { "record": 114.00, "athlete": "Leon Marchand", "country": "FRA", "year": 2024, "games": "파리" },
+        "wr": { "record": 114.00, "athlete": "Leon Marchand", "country": "FRA", "year": 2024 }
+      },
+      "women": {
+        "or": { "record": 126.06, "athlete": "Ye Shiwen", "country": "CHN", "year": 2012, "games": "런던" },
+        "wr": { "record": 124.06, "athlete": "Katinka Hosszú", "country": "HUN", "year": 2015 }
+      },
+      "notes": [
+        { "type": "drug", "text": "Ye Shiwen(여자 OR): 16세에 마지막 50m을 Lochte보다 빨리 수영 → 도핑 의혹 (확인X)", "gender": "F" }
+      ]
+    },
+    {
+      "sport": "swimming",
+      "category": "혼영",
+      "event": "400m 개인혼영",
+      "event_en": "400m Individual Medley",
+      "unit": "s",
+      "lower_is_better": true,
+      "status": "active",
+      "men": {
+        "or": { "record": 243.84, "athlete": "Leon Marchand", "country": "FRA", "year": 2024, "games": "파리" },
+        "wr": { "record": 243.84, "athlete": "Leon Marchand", "country": "FRA", "year": 2024 }
+      },
+      "women": {
+        "or": { "record": 268.52, "athlete": "Ye Shiwen", "country": "CHN", "year": 2012, "games": "런던" },
+        "wr": { "record": 266.36, "athlete": "Katinka Hosszú", "country": "HUN", "year": 2016 }
+      },
+      "notes": []
+    },
+    {
+      "sport": "weightlifting",
+      "category": "체급별",
+      "event": "61kg급",
+      "event_en": "61kg",
+      "unit": "kg",
+      "lower_is_better": false,
+      "status": "active",
+      "men": {
+        "or": { "record": 313, "athlete": "Li Fabin", "country": "CHN", "year": 2021, "games": "도쿄" },
+        "wr": { "record": 318, "athlete": "Li Fabin", "country": "CHN", "year": 2019 }
+      },
+      "women": null,
+      "notes": [],
+      "gender_note": "남자 체급 (여자와 체급 구분 다름)"
+    },
+    {
+      "sport": "weightlifting",
+      "category": "체급별",
+      "event": "73kg급",
+      "event_en": "73kg",
+      "unit": "kg",
+      "lower_is_better": false,
+      "status": "active",
+      "men": {
+        "or": { "record": 364, "athlete": "Shi Zhiyong", "country": "CHN", "year": 2021, "games": "도쿄" },
+        "wr": { "record": 364, "athlete": "Shi Zhiyong", "country": "CHN", "year": 2021 }
+      },
+      "women": null,
+      "notes": [],
+      "gender_note": "남자 체급"
+    },
+    {
+      "sport": "weightlifting",
+      "category": "체급별",
+      "event": "96kg급",
+      "event_en": "96kg",
+      "unit": "kg",
+      "lower_is_better": false,
+      "status": "active",
+      "men": {
+        "or": { "record": 416, "athlete": "Lasha Talakhadze", "country": "GEO", "year": 2021, "games": "도쿄" },
+        "wr": { "record": 416, "athlete": "Lasha Talakhadze", "country": "GEO", "year": 2021 }
+      },
+      "women": null,
+      "notes": [],
+      "gender_note": "남자 체급"
+    },
+    {
+      "sport": "weightlifting",
+      "category": "체급별",
+      "event": "49kg급",
+      "event_en": "49kg",
+      "unit": "kg",
+      "lower_is_better": false,
+      "status": "active",
+      "men": null,
+      "women": {
+        "or": { "record": 212, "athlete": "Hou Zhihui", "country": "CHN", "year": 2021, "games": "도쿄" },
+        "wr": { "record": 213, "athlete": "Jiang Huihua", "country": "CHN", "year": 2019 }
+      },
+      "notes": [],
+      "gender_note": "여자 체급"
+    },
+    {
+      "sport": "weightlifting",
+      "category": "체급별",
+      "event": "59kg급",
+      "event_en": "59kg",
+      "unit": "kg",
+      "lower_is_better": false,
+      "status": "active",
+      "men": null,
+      "women": {
+        "or": { "record": 247, "athlete": "Kuo Hsing-chun", "country": "TPE", "year": 2021, "games": "도쿄" },
+        "wr": { "record": 252, "athlete": "Kuo Hsing-chun", "country": "TPE", "year": 2021 }
+      },
+      "notes": [],
+      "gender_note": "여자 체급"
+    },
+    {
+      "sport": "weightlifting",
+      "category": "체급별",
+      "event": "76kg급",
+      "event_en": "76kg",
+      "unit": "kg",
+      "lower_is_better": false,
+      "status": "active",
+      "men": null,
+      "women": {
+        "or": { "record": 282, "athlete": "Li Wenwen", "country": "CHN", "year": 2021, "games": "도쿄" },
+        "wr": { "record": 286, "athlete": "Li Wenwen", "country": "CHN", "year": 2021 }
+      },
+      "notes": [],
+      "gender_note": "여자 체급"
+    },
+    {
+      "sport": "shooting",
+      "category": "소총",
+      "event": "10m 공기소총",
+      "event_en": "10m Air Rifle",
+      "unit": "points",
+      "lower_is_better": false,
+      "status": "active",
+      "men": {
+        "or": { "record": 252.8, "athlete": "William Shaner", "country": "USA", "year": 2021, "games": "도쿄" },
+        "wr": { "record": 253.3, "athlete": "Lihao Sheng", "country": "CHN", "year": 2024 }
+      },
+      "women": {
+        "or": { "record": 253.0, "athlete": "Ban Hyojin", "country": "KOR", "year": 2024, "games": "파리" },
+        "wr": { "record": 254.8, "athlete": "Ban Hyojin", "country": "KOR", "year": 2024 }
+      },
+      "notes": [
+        { "type": "info", "text": "사격은 남녀 성별 차이가 가장 적은 올림픽 종목 중 하나", "gender": "B" }
+      ]
+    },
+    {
+      "sport": "shooting",
+      "category": "권총",
+      "event": "10m 공기권총",
+      "event_en": "10m Air Pistol",
+      "unit": "points",
+      "lower_is_better": false,
+      "status": "active",
+      "men": {
+        "or": { "record": 244.8, "athlete": "Xie Yu", "country": "CHN", "year": 2024, "games": "파리" },
+        "wr": { "record": 246.5, "athlete": "Artem Chernousov", "country": "RUS", "year": 2019 }
+      },
+      "women": {
+        "or": { "record": 243.2, "athlete": "Oh Ye-jin", "country": "KOR", "year": 2024, "games": "파리" },
+        "wr": { "record": 246.3, "athlete": "Zorana Arunovic", "country": "SRB", "year": 2023 }
+      },
+      "notes": [
+        { "type": "info", "text": "남녀 기록 차이가 거의 없는 종목 (사격)", "gender": "B" }
+      ]
+    },
+    {
+      "sport": "cycling_track",
+      "category": "스프린트",
+      "event": "팀 스프린트",
+      "event_en": "Team Sprint",
+      "unit": "s",
+      "lower_is_better": true,
+      "status": "active",
+      "men": {
+        "or": { "record": 41.225, "athlete": "네덜란드", "country": "NED", "year": 2024, "games": "파리" },
+        "wr": { "record": 41.225, "athlete": "네덜란드", "country": "NED", "year": 2024 }
+      },
+      "women": {
+        "or": { "record": 45.472, "athlete": "영국", "country": "GBR", "year": 2024, "games": "파리" },
+        "wr": { "record": 45.472, "athlete": "영국", "country": "GBR", "year": 2024 }
+      },
+      "notes": []
+    },
+    {
+      "sport": "cycling_track",
+      "category": "지구력",
+      "event": "개인 추발 4000m",
+      "event_en": "Individual Pursuit 4000m",
+      "unit": "s",
+      "lower_is_better": true,
+      "status": "active",
+      "men": {
+        "or": { "record": 226.091, "athlete": "Filippo Ganna", "country": "ITA", "year": 2021, "games": "도쿄" },
+        "wr": { "record": 224.881, "athlete": "Filippo Ganna", "country": "ITA", "year": 2022 }
+      },
+      "women": {
+        "or": { "record": 251.198, "athlete": "Chloé Dygert", "country": "USA", "year": 2024, "games": "파리" },
+        "wr": { "record": 250.267, "athlete": "Chloé Dygert", "country": "USA", "year": 2024 }
+      },
+      "notes": []
+    },
+    {
+      "sport": "rowing",
+      "category": "스컬",
+      "event": "싱글 스컬",
+      "event_en": "Single Sculls",
+      "unit": "s",
+      "lower_is_better": true,
+      "status": "active",
+      "men": {
+        "or": { "record": 398.33, "athlete": "Robert Manson", "country": "NZL", "year": 2021, "games": "도쿄" },
+        "wr": { "record": 394.33, "athlete": "Oliver Zeidler", "country": "GER", "year": 2024 }
+      },
+      "women": {
+        "or": { "record": 432.90, "athlete": "Emma Twigg", "country": "NZL", "year": 2021, "games": "도쿄" },
+        "wr": { "record": 430.06, "athlete": "Karolien Florijn", "country": "NED", "year": 2024 }
+      },
+      "notes": []
+    },
+    {
+      "sport": "rowing",
+      "category": "스위프",
+      "event": "에이트",
+      "event_en": "Eight",
+      "unit": "s",
+      "lower_is_better": true,
+      "status": "active",
+      "men": {
+        "or": { "record": 321.60, "athlete": "영국", "country": "GBR", "year": 2012, "games": "런던" },
+        "wr": { "record": 319.86, "athlete": "캐나다", "country": "CAN", "year": 2012 }
+      },
+      "women": {
+        "or": { "record": 354.70, "athlete": "루마니아", "country": "ROU", "year": 2024, "games": "파리" },
+        "wr": { "record": 349.80, "athlete": "미국", "country": "USA", "year": 2013 }
+      },
+      "notes": []
+    },
+    {
+      "sport": "canoeing",
+      "category": "스프린트",
+      "event": "카약 싱글 1000m",
+      "event_en": "K-1 1000m",
+      "unit": "s",
+      "lower_is_better": true,
+      "status": "active",
+      "men": {
+        "or": { "record": 201.646, "athlete": "Adam Varga", "country": "HUN", "year": 2024, "games": "파리" },
+        "wr": { "record": 198.890, "athlete": "Martin Thomsen", "country": "DEN", "year": 2024 }
+      },
+      "women": null,
+      "notes": [],
+      "gender_note": "남자 전용 (여자는 500m)"
+    },
+    {
+      "sport": "canoeing",
+      "category": "스프린트",
+      "event": "카약 싱글 500m",
+      "event_en": "K-1 500m",
+      "unit": "s",
+      "lower_is_better": true,
+      "status": "active",
+      "men": null,
+      "women": {
+        "or": { "record": 105.904, "athlete": "Lisa Carrington", "country": "NZL", "year": 2024, "games": "파리" },
+        "wr": { "record": 103.874, "athlete": "Lisa Carrington", "country": "NZL", "year": 2024 }
+      },
+      "notes": [],
+      "gender_note": "여자 전용 (남자는 1000m)"
+    }
+  ],
+  "discontinued_sports": [
+    {
+      "sport": "줄다리기",
+      "sport_en": "Tug of War",
+      "icon": "🪢",
+      "years_active": "1900-1920",
+      "discontinued_year": 1920,
+      "reason": "IOC 종목 정리, 단일 국제연맹 부재",
+      "had_records": false
+    },
+    {
+      "sport": "폴로",
+      "sport_en": "Polo",
+      "icon": "🐴",
+      "years_active": "1900-1936",
+      "discontinued_year": 1936,
+      "reason": "참가국 부족, 대중성 저조",
+      "had_records": false
+    },
+    {
+      "sport": "크리켓",
+      "sport_en": "Cricket",
+      "icon": "🏏",
+      "years_active": "1900",
+      "discontinued_year": 1900,
+      "reason": "경기 시간 과다, 참가국 부족 (2028 LA에서 복귀 예정)",
+      "had_records": false,
+      "returning": 2028
+    },
+    {
+      "sport": "라크로스",
+      "sport_en": "Lacrosse",
+      "icon": "🥍",
+      "years_active": "1904-1908",
+      "discontinued_year": 1908,
+      "reason": "참가국 부족 (2028 LA에서 복귀 예정)",
+      "had_records": false,
+      "returning": 2028
+    },
+    {
+      "sport": "크로켓",
+      "sport_en": "Croquet",
+      "icon": "🏑",
+      "years_active": "1900",
+      "discontinued_year": 1900,
+      "reason": "참가국 부족",
+      "had_records": false
+    },
+    {
+      "sport": "모터보트",
+      "sport_en": "Motorboating",
+      "icon": "🚤",
+      "years_active": "1908",
+      "discontinued_year": 1908,
+      "reason": "참가 부족, 스포츠 정신과 부합하지 않음",
+      "had_records": true
+    },
+    {
+      "sport": "야구/소프트볼",
+      "sport_en": "Baseball/Softball",
+      "icon": "⚾",
+      "years_active": "1992-2020",
+      "discontinued_year": 2020,
+      "reason": "미국 중심 종목, MLB 선수 불참, 2028 LA에서 재도입",
+      "had_records": false,
+      "returning": 2028
+    },
+    {
+      "sport": "가라테",
+      "sport_en": "Karate",
+      "icon": "🥋",
+      "years_active": "2020",
+      "discontinued_year": 2020,
+      "reason": "2024 파리에서 제외됨",
+      "had_records": false
+    }
+  ],
+  "controversy_types": {
+    "drug": { "label": "약물 논란", "icon": "💊", "color": "#e74c3c" },
+    "wind": { "label": "풍속 논란", "icon": "💨", "color": "#3498db" },
+    "tech": { "label": "장비/기술 논란", "icon": "⚙️", "color": "#f39c12" },
+    "controversy": { "label": "기타 논란", "icon": "⚠️", "color": "#9b59b6" },
+    "info": { "label": "참고 정보", "icon": "ℹ️", "color": "#95a5a6" }
+  }
+}

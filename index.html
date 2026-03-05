@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>올림픽 남녀 기록 비교 | Olympic Records M vs W</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="hero">
+        <div class="hero-content">
+            <h1>올림픽 남녀 기록 비교</h1>
+            <p class="subtitle">Olympic Records: Men vs Women</p>
+            <p class="desc">기록 기반 종목의 올림픽 기록(OR)과 세계 기록(WR)을 남녀 통합으로 비교합니다</p>
+        </div>
+    </header>
+
+    <nav class="controls">
+        <div class="controls-inner">
+            <div class="filter-group">
+                <label for="sport-filter">종목</label>
+                <select id="sport-filter">
+                    <option value="all">전체 종목</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label for="category-filter">카테고리</label>
+                <select id="category-filter">
+                    <option value="all">전체</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label for="gender-filter">성별</label>
+                <select id="gender-filter">
+                    <option value="both">남녀 모두</option>
+                    <option value="M">남자만</option>
+                    <option value="F">여자만</option>
+                    <option value="compare">비교 보기</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label for="sort-by">정렬</label>
+                <select id="sort-by">
+                    <option value="sport">종목순</option>
+                    <option value="gap-desc">격차 큰 순</option>
+                    <option value="gap-asc">격차 작은 순</option>
+                    <option value="year-desc">최신 기록순</option>
+                    <option value="year-asc">오래된 기록순</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label for="search">검색</label>
+                <input type="text" id="search" placeholder="종목 또는 선수명...">
+            </div>
+            <div class="filter-group toggle-group">
+                <label>
+                    <input type="checkbox" id="show-discontinued" checked>
+                    폐지 종목 표시
+                </label>
+                <label>
+                    <input type="checkbox" id="show-notes" checked>
+                    논란/주석 표시
+                </label>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <section class="stats-bar" id="stats-bar">
+            <div class="stat-card">
+                <span class="stat-number" id="total-events">0</span>
+                <span class="stat-label">종목 수</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number" id="avg-gap">0%</span>
+                <span class="stat-label">평균 격차</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number" id="max-gap-event">-</span>
+                <span class="stat-label">최대 격차 종목</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number" id="min-gap-event">-</span>
+                <span class="stat-label">최소 격차 종목</span>
+            </div>
+        </section>
+
+        <section class="records-container" id="records-container">
+            <!-- Dynamically rendered -->
+        </section>
+
+        <section class="discontinued-section" id="discontinued-section">
+            <h2>폐지된 올림픽 종목</h2>
+            <div class="discontinued-grid" id="discontinued-grid">
+                <!-- Dynamically rendered -->
+            </div>
+        </section>
+    </main>
+
+    <div class="legend">
+        <h3>범례</h3>
+        <div class="legend-items">
+            <span class="legend-item"><span class="gender-badge male">M</span> 남자</span>
+            <span class="legend-item"><span class="gender-badge female">F</span> 여자</span>
+            <span class="legend-item note-icon drug">&#x1F48A;</span> 약물 논란
+            <span class="legend-item note-icon wind">&#x1F4A8;</span> 풍속 논란
+            <span class="legend-item note-icon tech">&#x2699;&#xFE0F;</span> 장비/기술 논란
+            <span class="legend-item note-icon controversy">&#x26A0;&#xFE0F;</span> 기타 논란
+            <span class="legend-item note-icon info">&#x2139;&#xFE0F;</span> 참고 정보
+        </div>
+    </div>
+
+    <footer>
+        <p>데이터 출처: Olympics.com, World Athletics, World Aquatics, Wikipedia</p>
+        <p>마지막 업데이트: 2024년 8월 (파리 올림픽 반영) | <a href="https://github.com">GitHub</a></p>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
